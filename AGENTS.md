@@ -1,3 +1,6 @@
+Purpose: Alejo's biosecurity work.
+Tag: biosec
+
 Read README.md for this project's purpose, setup and current state.
 
 ## Model access
