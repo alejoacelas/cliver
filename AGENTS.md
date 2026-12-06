@@ -1,4 +1,4 @@
-Purpose: Alejo's biosecurity work.
+Purpose: Alejo's work in biosecurity, and the people he knows through it.
 Tag: biosec
 
 Read README.md for this project's purpose, setup and current state.
